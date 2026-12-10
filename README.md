@@ -33,11 +33,10 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [image0.dev](https://image0.dev/) - Resizes, compresses, converts, batches, and strips image metadata locally, with offline support after loading.
 - [MassiveImg](https://massiveimg.com/) - Provides local image conversion and on-device AI image tools using browser-side WebAssembly.
 - [Metadata Remover](https://ianonymous3000.github.io/metadata-remover/) - Strips metadata from images, PDFs, Office documents, audio, video, and other supported files locally with WebAssembly.
-- [Motricialy Animated Discord Icon & Banner Maker](https://motricialy.com/tools/animated-discord-icon-banner-maker/) - Customizes animated templates, text, colors, and logos and renders looping Discord GIFs locally in the browser.
-- [Motricialy Online Image Editor](https://motricialy.com/tools/online-image-editor/) - Edits images locally in the browser with layers, text, drawing, cropping, adjustments, and filters.
+- [Motricialy Image DPI Checker](https://motricialy.com/tools/image-dpi-checker/) - Checks image DPI and print-size information directly in the browser.
+- [Motricialy Resize Image for Printing](https://motricialy.com/tools/resize-image-for-printing/) - Resizes images for common paper sizes and print DPI without a server-side file workflow.
 - [PicStudio](https://picstudio.app/) - Offers browser-local image editing, retouching, resizing, conversion, and on-device AI features.
 - [Pixmunk](https://pixmunk.com/) - Runs image background removal, upscaling, restoration, compression, OCR, and passport-photo tools on-device.
-- [SquareImage.dev](https://squareimage.dev/) - Makes rectangular photos square with blur, solid-color padding, resize, or crop while processing images locally in the browser.
 - [Squoosh](https://squoosh.app/) - Compresses and converts images locally using high-quality codecs without sending the image to a server.
 - [SVGFlow SVG Optimizer](https://svgflow.net/svg-optimizer) - Cleans and minifies SVG markup locally with configurable optimization passes.
 - [Watermarkerly](https://watermarkerly.com/) - Adds text or logo watermarks to images entirely in the browser.
@@ -47,40 +46,33 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 - [ClawPDF](https://clawpdf.netlify.app/) - Edits, merges, splits, rotates, watermarks, OCRs, and reorganizes PDFs in a static client-side app.
 - [CrabPDF](https://crabpdf.com/) - Provides a local PDF workspace for editing, annotation, OCR, redaction, page organization, and export.
 - [Mango PDF Editor](https://getmangoapp.com/pdf-editor/) - Adds text, drawing, highlights, merge, split, rotation, and page management entirely in the browser.
-- [MinuteKit PDF Studio](https://minutekit.pages.dev/pdf-studio/) - Creates PDF handouts from typed notes locally in the browser without uploading document text or requiring an account.
-- [Motricialy Online PDF Editor](https://motricialy.com/tools/online-pdf-editor/) - Edits PDF text and images, annotates documents, fills forms, adds signatures, and organizes pages with browser-local processing.
-- [PDF Annotation](https://pdfannotation.app/) - Annotates, signs, fills forms, and marks up PDF files locally in the browser without requiring an account.
+- [Motricialy Remove Crop Marks from PDF](https://motricialy.com/tools/remove-crop-marks-from-pdf/) - Detects and removes printer crop-mark margins from PDFs in the browser.
 - [PDFLime](https://www.pdflime.com/) - Offers client-side PDF merge, split, compression, conversion, text extraction, and watermark tools.
 - [PDFMatrix](https://pdfmatrix.dharshankumar.com/) - Provides a privacy-first PDF toolkit for merging, splitting, rotating, converting, and related document tasks.
 - [PriviFile](https://privifile.com/) - Handles common PDF and image workflows locally, including annotation, redaction, page organization, and metadata cleanup.
+- [ToolyPDF](https://toolypdf.com) - Free browser-based PDF and image tools: merge, split, compress, rotate, watermark, reorder or remove pages, add page numbers, convert between PDF and images, and extract text. Files are processed in the tab and never uploaded.
 
 ## Audio and Video
 
 - [AudioMass](https://www.audiomass.co/) - Full-featured open-source audio and waveform editor that runs entirely in the browser with no backend.
 - [Hivly Audio Editor](https://hivly.net/audio/audio-editor/) - Edits audio locally with cut, trim, fades, gain changes, effects, and MP3 or WAV export.
 - [Nayan Editor](https://www.nayanui.com/video-editor) - Multi-track browser video editor using local WebCodecs processing with no upload requirement.
-- [QuietTake](https://noiseremover.site/) - Reduces speech noise locally with RNNoise and exports WAV without signup or audio upload, for files up to 50 MB and five minutes.
 - [Tapecut](https://tapecut.app/) - Cuts, splits, fades, normalizes, and exports audio locally in the browser.
-- [video2mp4 Local MP4 Converter](https://video2mp4.com/convert-video-to-mp4/) - Remuxes MP4-compatible streams from selected local video files in the browser without uploading them.
 
 ## Text and Writing
 
-- [ASCII Images Flowchart Generator](https://ascii-images.com/ascii-flowchart-generator) - Formats 1-8 ASCII-labelled steps and an optional final yes/no branch locally in the browser.
 - [HermesMarkdown](https://hermesmarkdown.com/) - Edits Markdown in local folders and saves plain files directly to disk; GitHub sync and AI integrations are optional.
 - [iLoveMD Mermaid Editor](https://iluvmd.com/mermaid-editor) - Renders Mermaid diagrams locally and exports them as SVG or PNG without uploading diagram source.
 - [Motricialy SRT Line Breaker](https://motricialy.com/tools/srt-line-breaker/) - Reformats subtitle line breaks locally for SRT workflows.
 - [Open-Source Mermaid Editor](https://ryan-miles.github.io/open-source-mermaid-editor/) - Edits Mermaid diagrams and exports high-resolution images entirely in the browser.
-- [SubtitleFixer](https://subtitlefixer.com/) - Shifts, re-syncs, re-encodes, converts (SRT, VTT, ASS, SBV, SUB, TXT) and merges subtitle files locally in the browser; open-source code makes the no-upload processing verifiable.
 - [WebKnife Text Diff](https://webknife.net/diff) - Compares text by line, word, or character locally and exports a diff.
 
 ## Data and Spreadsheets
 
 - [99tools CSV & Excel Viewer](https://99tools.dev/tools/csv-viewer) - Opens CSV, TSV, Excel, and OpenDocument spreadsheets locally for sorting, searching, and export.
 - [Bryant Smith CSV Deduplicator](https://tools.bryantsmith.com/tools/csv-deduplicator/) - Removes duplicate CSV rows locally with configurable key columns and matching options.
-- [CSV Recipe](https://vit-percentage-recovery.cektekstudios.chatgpt.site/csv-recipe/) - Selects, reorders, and renames CSV columns locally, with reusable JSON recipes for repeated exports.
 - [doff](https://doff-franklioxygen.vercel.app/) - Local-first diff workspace for text, images, PDFs, spreadsheets, and folders; file comparison happens in the browser.
-- [Motricialy Online Excel Editor](https://motricialy.com/tools/online-excel-editor/) - Creates and edits XLSX workbooks, including cell values and standard formulas, with local browser processing and XLSX export.
-- [PageUtil CSV Fixer](https://pageutil.com/csv-fixer/) - Inspects CSV encoding and malformed rows, supports review of text repairs, and exports CSV or Excel with identifiers preserved as text, with file processing kept in the browser.
+- [Motricialy Remove Hyperlinks from Excel](https://motricialy.com/tools/remove-hyperlinks-from-excel/) - Removes hyperlinks from Excel workbooks in the browser and returns a cleaned file.
 
 ## Developer and Security
 
@@ -95,12 +87,11 @@ Privacy behavior can change. For highly sensitive material, check the tool's cur
 
 - [Candid Tools](https://candidtools.com/) - Collection of client-side image, PDF, formatting, and utility tools; file-processing tools stay in the browser, while a small number of lookup features use network services.
 - [DuneTools](https://www.dunetools.com/) - Local-first PDF, image, media, and utility collection built around WebAssembly and browser processing.
-- [Hivly](https://hivly.net/) - Large collection of browser-local image, PDF, audio, video, text, spreadsheet, and file utilities with no file uploads.
 - [LocalTools](https://localtools.io/) - Browser-local image, PDF, document, calculator, and utility collection with no account requirement.
 - [No Upload](https://noupload.dev/) - Local-only tools for PDFs, spreadsheets, images, invoices, and related small tasks.
-- [NoCloudFiles](https://nocloudfiles.com/) - Select contacts from a vCard backup, convert shifts to calendar events, and clean CSV files locally in the browser.
 - [Tools Without AI](https://toolswithoutai.com/) - Large collection of client-side image, PDF, data, developer, text, color, Markdown, and SEO utilities.
 - [useonlinetools](https://useonlinetools.com/) - Open-source browser utilities for PDF, image, developer, and conversion tasks with no file uploads.
+- [Hivly](https://hivly.net/) - Large collection of browser-local image, PDF, audio, video, text, spreadsheet, and file utilities with no file uploads.
 
 ## Contributing
 
